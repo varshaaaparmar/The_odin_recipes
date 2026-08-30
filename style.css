@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+body{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2eFCkfXh5dn6M93CQJuy7OUqEOzOaiD9nnI1LByEf2w&s=10');
+    background-size: cover;
+    color: rgb(243, 240, 238);
+}
+h1{
+    text-align: center;
+}
+.box1{
+    height: 550px;
+    width: 450px;
+    background-color: aliceblue;
+    margin: 50px;
+    background-image: url('./dal_baati.webp');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 10px;
+    font-weight: bold;
+    font-size: 24px;
+}
+.box2{
+    height: 600px;
+    width: 500px;
+    background-color: aliceblue;
+    margin: 50px; 
+    background-image: url('./gatte_ki_sabji.webp');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 10px;
+    font-weight: bold;
+    font-size: 24px;
+}
+.box3{
+ height: 550px;
+    width: 450px;
+    background-color: aliceblue;
+    margin: 50px;
+    background-image: url('./Ghevar.webp');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 10px;
+    font-weight: bold;
+    font-size: 24px;
+}
+.box{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+a{
+    color: aliceblue;
+}
+h3{
+    margin: 30px;
+    font-size: 40px;
+    text-align: center;
+}
+h4{
+font-size: 30px;
+text-align: center;
+}
+.box1:hover,
+.box2:hover,
+.box3:hover{
+    transform: scale(1.08);
+    
+}
